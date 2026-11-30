@@ -1,0 +1,6 @@
+{
+  "name": "Empreendedorismo Descomplicado",
+  "description": "Curso interativo gamificado em 5 módulos para estruturar e lançar sua empresa do zero, pronto para venda e entrega via link na Hotmart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
